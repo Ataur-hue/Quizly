@@ -30,7 +30,7 @@
 Choose a topic, meet Nova, and select your preferred difficulty.
 
 <p align="center">
-  <img src="Screenshot%202026-12-01%130923.jpg" alt="Quizly Setup Screen" width="85%">
+  <img src="Screenshot%202026-12-01%130923.png" alt="Quizly Setup Screen" width="85%">
 </p>
 
 ### 2. Live Gameplay & Lifelines
